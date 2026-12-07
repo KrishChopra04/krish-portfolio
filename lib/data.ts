@@ -10,6 +10,12 @@ export interface Essay {
 
 export const essays: Essay[] = [
 
+  { date: 'November 2026',
+    title: 'Circulating Detritus: Iteration and the Material Life of the Cinematic Medium',
+    type: 'Short Articles',
+    url: '/essays/falcon.pdf',
+    featured: true,
+
   { date: 'October 2026',
     title: 'The Long Count: Projection, Duration, and Evidence in The Corbett-Fitzsimmons Fight',
     type: 'Essay',
@@ -30,7 +36,6 @@ export const essays: Essay[] = [
     title: 'Making the Unknowable, Knowable: The Femme Fatale’s Collapse in The Grifters and Jackie Brown',
     type: 'Short Article',
     url: '/essays/grifters.pdf',
-    featured: true,
   },
 
   {
