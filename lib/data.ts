@@ -15,6 +15,7 @@ export const essays: Essay[] = [
     type: 'Short Articles',
     url: '/essays/falcon.pdf',
     featured: true,
+  },
 
   { date: 'October 2026',
     title: 'The Long Count: Projection, Duration, and Evidence in The Corbett-Fitzsimmons Fight',
